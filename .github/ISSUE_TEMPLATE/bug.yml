@@ -1,0 +1,54 @@
+name: Report a problem
+description: Crashes, freezes, weird graphics or anything else that isn't working.
+body:
+  - type: markdown
+    attributes:
+      value: Please don't attach any game files, keys or firmware. The log is enough.
+  - type: input
+    id: build
+    attributes:
+      label: Alpine build
+      description: Settings › About shows it.
+      placeholder: 2.0.771
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - AYN Thor Max (16 GB)
+        - AYN Thor Pro (12 GB)
+        - AYN Thor Base (8 GB)
+        - Something else (say which below)
+    validations:
+      required: true
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game
+      options:
+        - "The Legend of Zelda: Ocarina of Time"
+        - Donkey Kong Bananza
+        - Mario Kart World
+        - Pokémon Pokopia
+        - "Fire Emblem: Fortune's Weave"
+        - Star Fox
+        - Another game (say which below)
+        - No game, it's about the app
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Where were you in the game, what were you doing, and does it happen every time?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Drag the file in here. It's the newest one in Android/data/dev.nxnative.android.thormesh/files/logs. It's pretty hard to tell what went wrong without it.
+    validations:
+      required: false

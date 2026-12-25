@@ -1,108 +1,121 @@
 <div align="center">
 
-<picture>
-  <img src="assets/alpine-banner.svg" alt="Alpine — Android Test Releases" width="100%" />
-</picture>
-
-<br />
+<img src="assets/alpine-banner.svg" alt="Alpine: your own games, running natively on the AYN Thor" width="100%" />
 
 <p>
-  <a href="https://github.com/AlpineBuilds/alpine-releases/releases">
-    <img src="https://img.shields.io/github/v/release/AlpineBuilds/alpine-releases?include_prereleases&style=for-the-badge&label=Latest%20Build&color=3FC7A8&labelColor=0E2540" alt="Latest Build" />
-  </a>
-  <a href="https://github.com/AlpineBuilds/alpine-releases/releases">
-    <img src="https://img.shields.io/github/downloads/AlpineBuilds/alpine-releases/total?style=for-the-badge&label=Downloads&color=6F94B6&labelColor=0E2540" alt="Total Downloads" />
-  </a>
-  <a href="https://ko-fi.com/alpineonandroid">
-    <img src="https://img.shields.io/badge/Support%20on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white&labelColor=0E2540" alt="Support Alpine on Ko-fi" />
-  </a>
+  <a href="https://github.com/AlpineBuilds/alpine-releases/releases"><img src="https://img.shields.io/github/v/release/AlpineBuilds/alpine-releases?include_prereleases&style=for-the-badge&label=Latest%20build&color=3FC7A8&labelColor=0E2540" alt="Latest build" /></a>
+  <a href="https://github.com/AlpineBuilds/alpine-releases/releases"><img src="https://img.shields.io/github/downloads/AlpineBuilds/alpine-releases/total?style=for-the-badge&label=Downloads&color=6F94B6&labelColor=0E2540" alt="Total downloads" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-9BC3D9?style=for-the-badge&labelColor=0E2540" alt="License: GPL-3.0-or-later" /></a>
+  <a href="https://ko-fi.com/alpineonandroid"><img src="https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white&labelColor=0E2540" alt="Support Alpine on Ko-fi" /></a>
 </p>
 
-<p>
-  <strong>Alpine</strong> is a performance-tuned Android Vulkan runtime and Turnip GPU driver build,<br />
-  profiled and optimized for the <strong>AYN Thor Max</strong> (Snapdragon 8 Gen 2 · Adreno 740).
-</p>
+**Alpine runs games dumped from your own console natively on Android.**<br />
+Built and tuned around the AYN Thor.
 
-<p>
-  <a href="https://github.com/AlpineBuilds/alpine-releases/releases"><strong>Download Latest Release</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://ko-fi.com/alpineonandroid"><strong>Support Development on Ko-fi</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="#quick-start"><strong>Install Guide</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="#reporting-issues--logs"><strong>Send Logs</strong></a>
-</p>
+**[Download](https://github.com/AlpineBuilds/alpine-releases/releases)** &nbsp;·&nbsp; **[Games](#games)** &nbsp;·&nbsp; **[Devices](#devices)** &nbsp;·&nbsp; **[Getting started](#getting-started)** &nbsp;·&nbsp; **[Report a problem](#something-not-working)**
 
 </div>
 
 ---
 
-> [!TIP]
-> **Support development:** Optional tips help support ongoing Android Vulkan graphics, GPU driver, and handheld performance work on **[Ko-fi (ko-fi.com/alpineonandroid)](https://ko-fi.com/alpineonandroid)**. Donations are completely optional and unlock nothing—every build stays free.
+## Games
 
-> [!CAUTION]
-> **Never uninstall Alpine to install a newer build.** Uninstalling deletes your saves and prepared game pack. Every release here is signed with the same key and installs directly over the previous build. If Android refuses an update, share the error message instead of uninstalling.
+Speeds are from my own Thor Max. There's more on each game in [COMPATIBILITY.md](https://github.com/AlpineBuilds/alpine-releases/blob/main/COMPATIBILITY.md), like what's still off and which build it was tested on.
 
----
+| Game | Status&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Speed on the Thor Max | Played |
+| :--- | :--- | :--- | :--- |
+| **Pokémon Pokopia** | <img src="assets/status-great.svg" alt="Great" align="middle" /> | 60 fps | First areas |
+| **Fire Emblem: Fortune's Weave** | <img src="assets/status-great.svg" alt="Great" align="middle" /> | 30 fps, the game's own speed | Early chapters |
+| **Star Fox** | <img src="assets/status-great.svg" alt="Great" align="middle" /> | 55 to 60 fps, lower in cutscenes | Full game |
+| **Donkey Kong Bananza** | <img src="assets/status-good.svg" alt="Good" align="middle" /> | 45 to 58 fps, 30 to 40 when a lot is going on | Several layers |
+| **Mario Kart World** | <img src="assets/status-good.svg" alt="Good" align="middle" /> | 34 to 51 fps in races | Races and free roam |
+| **Zelda: Ocarina of Time** | <img src="assets/status-good.svg" alt="Good" align="middle" /> | 25 to 40 fps in most places, closer to 20 in the busiest spots | 100% |
 
-## Quick Start
+Great is at or close to full speed, Good runs well but has some slower spots, and Playable is more around 20 fps.
 
-| Step | Action |
-| :--- | :--- |
-| **1. Download** | Grab the latest APK from [**Releases**](https://github.com/AlpineBuilds/alpine-releases/releases) (or the tester bundle `.zip`, which also includes the standalone Turnip driver and full tester guide). |
-| **2. Install** | Install the APK directly over your existing Alpine app. On first launch, Alpine installs its bundled Turnip driver and selects it automatically. |
-| **3. Prepare** | Add your own legally backed-up files and tap **Prepare** to build the local pack and shader cache. Keep the device charging during first-time setup. |
-| **4. Play** | Close background apps and tap **Play**. The first visit to an area compiles pipelines and may hitch briefly—judge frame pacing from the second run. |
-
----
-
-## Automatic Updates
-
-Alpine checks this repository every time it opens:
-
-- When a newer release is available, the app shows the changelog with a one-tap **Update** button.
-- You can also check manually at any time under **Settings › Updates › Check for updates**.
-- Updates install in place so your saves and prepared game stay intact. If a build requires updated shaders, accept **Update shaders** (or use **Game › Storage › Prepare again**).
+Nothing else has been tested yet, so if you've tried another game, [send a quick report](https://github.com/AlpineBuilds/alpine-releases/issues/new?template=compatibility.yml).
 
 ---
 
-## Importing & Restoring Saves
+## Devices
 
-1. Open the game's page in Alpine and go to **Saves › Import save**.
-2. Pick a `.zip` archive or save folder (standard save folders and archives are supported).
-3. Alpine detects the save, automatically backs up your existing save, and installs the imported one.
-4. Use **Saves › Restore saves** at any time to roll back.
+| Device | Status&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Notes |
+| :--- | :--- | :--- |
+| **AYN&nbsp;Thor&nbsp;Max** (16&nbsp;GB) | <img src="assets/status-main.svg" alt="Main device" align="middle" /> | What Alpine is built and tested on, so it gets the most attention. |
+| **AYN&nbsp;Thor&nbsp;Pro** (12&nbsp;GB) | <img src="assets/status-works.svg" alt="Works" align="middle" /> | Less tested, and uses lighter memory settings. Worth closing other apps first, especially for Ocarina. |
+| **AYN&nbsp;Thor&nbsp;Base** (8&nbsp;GB) | <img src="assets/status-experimental.svg" alt="Experimental" align="middle" /> | 8 GB is pretty tight, so the bigger games can run out of memory. |
+| **Other Snapdragon 8 Gen 2** | <img src="assets/status-untested.svg" alt="Not tested" align="middle" /> | Same GPU, just haven't had one to try. Reports would definitely help. |
+| **Snapdragon 8 Elite** | <img src="assets/status-issue.svg" alt="Known issue" align="middle" /> | Black screen after picking a save on a Galaxy S25, more in [#9](https://github.com/AlpineBuilds/alpine-releases/issues/9). |
 
----
-
-## Good to Know
-
-- **Memory:** Keep **Game settings › RAM saver** enabled and close other apps before playing. Phones with 12 GB of RAM or less are more prone to low-memory kills; builds are primarily tuned and tested on the 16 GB AYN Thor Max.
-- **Dual-screen behavior:** The bottom screen dims/blacks out during gameplay so background apps cannot steal focus—tap it whenever you want controls back.
-- **First-run hitches:** New areas and first-time effects compile shaders once and cache them for subsequent runs.
-- **Sharing:** Please share a link to this page rather than re-uploading APKs so everyone gets the latest build, driver, and release notes.
+The included GPU driver is only for Adreno, so phones with a different GPU aren't supported.
 
 ---
 
-## Reporting Issues & Logs
+## The second screen
 
-<details>
-<summary><strong>How to grab and share a session log</strong></summary>
+<img src="assets/companions.png" alt="Three companion screens: a mission map, a checklist and a journal" width="100%" />
 
 <br />
 
-1. After a crash, tap **Share log** in the crash dialog, or copy the newest file from:
-   ```text
-   Android/data/dev.nxnative.android.thormesh/files/logs/
-   ```
-2. If the app closed unexpectedly, launch the game once more (reaching the title screen is enough) and send that log too—it records how the previous run ended.
-3. Include your build number, device, and a short note on where you were and what happened.
+The Thor has two screens, so the bottom one should actually be useful. Every game on the list has its own companion, and depending on the game that's a live map, a radar, a checklist or race info. Ocarina also lets you pick how much it gives away, so a first playthrough won't get spoiled.
+
+Alpine also comes with its own GPU driver (Turnip, built for the Thor's Adreno 740), and each game starts on settings that are already worked out, so there isn't much to mess with. Updates are done in the app and go right over the old build, so saves stay where they are.
+
+---
+
+## Getting started
+
+1. Grab the newest APK from [Releases](https://github.com/AlpineBuilds/alpine-releases/releases) and install it.
+2. Add your game. It has to be your own dump, since Alpine doesn't come with any games, keys or firmware.
+3. Tap **Prepare** and leave it on the charger. It's only once per game, unless a release says otherwise.
+4. Play. New areas can stutter the first time while the shaders get built, so the second run is the one to judge.
+
+> [!CAUTION]
+> **Don't uninstall Alpine to update it, that deletes your saves.** New builds install right over the old one. If Android won't allow it, open an issue with the message it gives you.
+
+<details>
+<summary><strong>Bringing your saves over</strong></summary>
+
+<br />
+
+On the game's page, go to **Saves › Import save** and pick a `.zip` or a save folder. It backs up what's already there first, and **Saves › Restore saves** brings that back if something goes wrong.
+
+</details>
+
+<details>
+<summary><strong>If it's running slow</strong></summary>
+
+<br />
+
+Close other apps before playing, since memory is generally what the bigger games run out of. Leave **RAM saver** on in the game's settings too. If it's still slow, try a lower resolution or a faster preset.
 
 </details>
 
 ---
 
-> [!NOTE]
-> Alpine is an independent open-source graphics and runtime project. It contains **no console software, keys, or firmware**, and works only with files you dumped from hardware you own.
->
-> **Source code:** every release includes `Alpine-<version>-source.tar.gz`, the complete source that build was made from. Alpine's APK is licensed GPL-3.0-or-later as a whole; the project's own files are MIT. The "Source code (zip)" links GitHub adds automatically are only this page's files.
+## Something not working?
+
+[Open an issue](https://github.com/AlpineBuilds/alpine-releases/issues/new?template=bug.yml) and attach the log, that's usually enough to figure out what happened. After a crash there's a **Share log** button in the app, or grab the newest file from this folder:
+
+`Android/data/dev.nxnative.android.thormesh/files/logs/`
+
+If it closed without any message, start the game one more time and send that log instead, since it shows how the last run ended.
+
+Right now most of the work is going into the short freezes and slower spots in Ocarina, and memory use on the 8 GB and 12 GB Thor.
+
+---
+
+## About
+
+Alpine is unofficial and has nothing to do with the companies that own these games. It doesn't include any console software, keys or firmware, and it's only meant for files dumped from hardware you own.
+
+It's free software under the [GPL, version 3 or later](https://github.com/AlpineBuilds/alpine-releases/blob/main/LICENSE). The full source for each build is on its release as `Alpine-<version>-source`. The "Source code" links that GitHub adds are only this page.
+
+A lot of this is built on other people's work, and they're listed in [CREDITS.md](https://github.com/AlpineBuilds/alpine-releases/blob/main/CREDITS.md). When sharing Alpine, please link to this page instead of passing the APK around so everyone gets the newest build.
+
+<div align="center">
+<br />
+
+Alpine is free and it's staying that way. There's a [Ko-fi](https://ko-fi.com/alpineonandroid) if you'd like to support it. It doesn't unlock anything, it just helps me keep working on it.
+
+</div>

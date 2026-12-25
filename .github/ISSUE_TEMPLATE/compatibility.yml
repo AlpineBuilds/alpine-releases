@@ -1,0 +1,44 @@
+name: Compatibility report
+description: How a game runs on your device.
+title: "[Compatibility] "
+body:
+  - type: input
+    id: game
+    attributes:
+      label: Game and its version
+      placeholder: Star Fox, 1.0.1
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and memory
+      placeholder: AYN Thor Pro, 12 GB
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Alpine build
+      placeholder: 2.0.771
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: How does it run?
+      options:
+        - Great, at or close to full speed
+        - Good, runs well with some slower spots
+        - Playable, around 20 fps most of the time
+        - Starts, but isn't playable
+        - Doesn't start
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Speed, settings and problems
+      description: Roughly what fps you got, which preset you used, how long you played and anything that went wrong. Attach the log if you can.
+    validations:
+      required: true

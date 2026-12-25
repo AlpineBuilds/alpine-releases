@@ -1,0 +1,66 @@
+# Compatibility
+
+What's been played so far, how it runs, and what's still off. Everything here is from my own AYN Thor Max (Snapdragon 8 Gen 2, 16 GB) with the driver that comes with Alpine.
+
+Last updated December 24, 2026, on build 2.0.771.
+
+| Game | Status&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Played | Game version | Last measured on |
+| :--- | :--- | :--- | :--- | :--- |
+| [Pokémon Pokopia](#pokémon-pokopia) | <img src="assets/status-great.svg" alt="Great" align="middle" /> | First areas | 3.0.0 | 2.0.750 |
+| [Fire Emblem: Fortune's Weave](#fire-emblem-fortunes-weave) | <img src="assets/status-great.svg" alt="Great" align="middle" /> | Early chapters | v131072 | 2.0.769 |
+| [Star Fox](#star-fox) | <img src="assets/status-great.svg" alt="Great" align="middle" /> | Full game | v131072 | 2.0.707 |
+| [Donkey Kong Bananza](#donkey-kong-bananza) | <img src="assets/status-good.svg" alt="Good" align="middle" /> | Several layers | v458752 | 2.0.750 |
+| [Mario Kart World](#mario-kart-world) | <img src="assets/status-good.svg" alt="Good" align="middle" /> | Races and free roam | 1.9.0 | 2.0.715 |
+| [Zelda: Ocarina of Time](#the-legend-of-zelda-ocarina-of-time) | <img src="assets/status-good.svg" alt="Good" align="middle" /> | 100% | v131072 | 2.0.771 |
+
+Great is at or close to full speed, Good runs well but has some slower spots, and Playable is more around 20 fps.
+
+---
+
+### Pokémon Pokopia
+
+Runs at 59 to 60 fps at 1080p, and that held for a 17 minute run. The first areas have been played on a new save and an older one. There's a short pause here and there when it runs into a new shader for the first time, mostly under a second.
+
+Not tested yet on the 8 GB or 12 GB Thor, or with version 2.0.1 of the game.
+
+The companion has a radar for what's nearby, along with items, boxes, your collection and your town.
+
+### Fire Emblem: Fortune's Weave
+
+A steady 30 fps, which is the game's own speed. Only the early chapters have been played, so anything past that is still unknown. There are a few pauses of 2 to 6 seconds, and those are probably loading.
+
+The companion has plans for the day, people, quests and a search. Recruiting, gifts and quests still need testing since I haven't gotten that far.
+
+### Star Fox
+
+55 to 60 fps in most missions, 45 to 56 in the last fights and 23 to 30 in cutscenes. Played all the way through.
+
+The companion has a mission briefing, the route map, records and challenges.
+
+### Donkey Kong Bananza
+
+45 to 58 fps in most places, and 30 to 40 when a lot is getting broken up at once. Played through several layers, in runs of up to 20 minutes without a crash. It can freeze for a few seconds when you get somewhere new, and the map screen is pretty slow at 8 to 10 fps.
+
+The companion has a radar that points to the closest thing you're missing, and it shows what's left on each layer.
+
+### Mario Kart World
+
+34 to 51 fps in races and 57 to 60 in menus. Races and free roam have been played so far.
+
+The companion shows the course map with all the racers, your place, items and lap times.
+
+### The Legend of Zelda: Ocarina of Time
+
+25 to 40 fps in most places, and up to 60 in smaller ones. The busier views, like parts of Kakariko, get down to about 20. This is the one I've put the most time into, and it's been played to 100%.
+
+It still has short freezes, usually about a third of a second but sometimes longer, and once in a while it can crash while loading a new area. It also needs a lot of memory, so the 8 GB and 12 GB Thor can run short.
+
+The 720p Fast preset is a good place to start. Fastest gains the most speed, but there's less grass.
+
+The companion has a live map, songs, a checklist, and a guide that opens up as you play so it doesn't spoil the story.
+
+---
+
+## Tried it on something else?
+
+If you've played on another device, or tried a game that isn't here, [send a quick report](https://github.com/AlpineBuilds/alpine-releases/issues/new?template=compatibility.yml). Attach the log if you can since it has the exact speeds.
