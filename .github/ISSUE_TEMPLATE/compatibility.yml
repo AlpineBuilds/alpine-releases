@@ -28,6 +28,7 @@ body:
     attributes:
       label: How does it run?
       options:
+        - Pick one
         - Great, at or close to full speed
         - Good, runs well with some slower spots
         - Playable, around 20 fps most of the time

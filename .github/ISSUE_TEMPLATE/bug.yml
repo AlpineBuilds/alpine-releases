@@ -17,6 +17,7 @@ body:
     attributes:
       label: Device
       options:
+        - Pick one
         - AYN Thor Max (16 GB)
         - AYN Thor Pro (12 GB)
         - AYN Thor Base (8 GB)
@@ -28,6 +29,7 @@ body:
     attributes:
       label: Game
       options:
+        - Pick one
         - "The Legend of Zelda: Ocarina of Time"
         - Donkey Kong Bananza
         - Mario Kart World
