@@ -50,6 +50,8 @@ Nothing else has been tested yet, so if you've tried another game, [send a quick
 | **Retroid&nbsp;Pocket&nbsp;5** (Snapdragon&nbsp;865) | <img src="assets/status-looking.svg" alt="Looking into it" align="middle" /> | Runs pretty slow for now, around 11 fps in Ocarina, and the game stopped after about a minute. |
 | **Retroid&nbsp;Pocket&nbsp;Duo** (Adreno&nbsp;722) | <img src="assets/status-looking.svg" alt="Looking into it" align="middle" /> | Ocarina starts, but it's very slow and stopped within the first minute. |
 
+The Thor comes first since that's what I have, but the plan is for Alpine to run well on more Android devices over time. If yours isn't working yet, sending a report from the app is the best way to help with that.
+
 The included GPU driver is only for Adreno, so phones with a different GPU aren't supported.
 
 ---
