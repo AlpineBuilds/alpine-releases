@@ -28,6 +28,7 @@ Speeds are from my own Thor Max. There's more on each game in [COMPATIBILITY.md]
 | **Fire Emblem: Fortune's Weave** | <img src="assets/status-great.svg" alt="Great" align="middle" /> | 30 fps, the game's own speed | Early chapters |
 | **Star Fox** | <img src="assets/status-great.svg" alt="Great" align="middle" /> | 55 to 60 fps, lower in cutscenes | Full game |
 | **Donkey Kong Bananza** | <img src="assets/status-good.svg" alt="Good" align="middle" /> | 45 to 58 fps, 30 to 40 when a lot is going on | Several layers |
+| **Splatoon Raiders** | <img src="assets/status-good.svg" alt="Good" align="middle" /> | 46 to 53 fps in raids, 30 to 40 in the biggest scenes | First few raids |
 | **Mario Kart World** | <img src="assets/status-good.svg" alt="Good" align="middle" /> | 34 to 51 fps in races | Races and free roam |
 | **Zelda: Ocarina of Time** | <img src="assets/status-good.svg" alt="Good" align="middle" /> | 25 to 40 fps in most places, closer to 20 in the busiest spots | 100% |
 

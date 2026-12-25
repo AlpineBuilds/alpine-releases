@@ -2,7 +2,7 @@
 
 What's been played so far, how it runs, and what's still off. Everything here is from my own AYN Thor Max (Snapdragon 8 Gen 2, 16 GB) with the driver that comes with Alpine.
 
-Last updated December 24, 2026, on build 2.0.771.
+Last updated December 25, 2026, on build 2.0.786.
 
 | Game | Status&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Played | Game version | Last measured on |
 | :--- | :--- | :--- | :--- | :--- |
@@ -10,6 +10,7 @@ Last updated December 24, 2026, on build 2.0.771.
 | [Fire Emblem: Fortune's Weave](#fire-emblem-fortunes-weave) | <img src="assets/status-great.svg" alt="Great" align="middle" /> | Early chapters | v131072 | 2.0.769 |
 | [Star Fox](#star-fox) | <img src="assets/status-great.svg" alt="Great" align="middle" /> | Full game | v131072 | 2.0.707 |
 | [Donkey Kong Bananza](#donkey-kong-bananza) | <img src="assets/status-good.svg" alt="Good" align="middle" /> | Several layers | v458752 | 2.0.750 |
+| [Splatoon Raiders](#splatoon-raiders) | <img src="assets/status-good.svg" alt="Good" align="middle" /> | First few raids | v65536 | 2.0.784 |
 | [Mario Kart World](#mario-kart-world) | <img src="assets/status-good.svg" alt="Good" align="middle" /> | Races and free roam | 1.9.0 | 2.0.715 |
 | [Zelda: Ocarina of Time](#the-legend-of-zelda-ocarina-of-time) | <img src="assets/status-good.svg" alt="Good" align="middle" /> | 100% | v131072 | 2.0.771 |
 
@@ -42,6 +43,14 @@ The companion has a mission briefing, the route map, records and challenges.
 45 to 58 fps in most places, and 30 to 40 when a lot is getting broken up at once. Played through several layers, in runs of up to 20 minutes without a crash. It can freeze for a few seconds when you get somewhere new, and the map screen is pretty slow at 8 to 10 fps.
 
 The companion has a radar that points to the closest thing you're missing, and it shows what's left on each layer.
+
+### Splatoon Raiders
+
+46 to 53 fps in raids at 720p, and up to 60 in menus and lighter areas. The ship's deck and the biggest scenes are closer to 30 to 40. It's the newest game on here and only the first few raids have been played, so anything past that is still unknown.
+
+It can freeze for about a third of a second every minute or so, and new places can stutter the first time. At the very start, some words you're supposed to pick can be missing. 720p is the resolution to start with. It hasn't been tried on the 8 GB or 12 GB Thor yet.
+
+The companion follows your progress on its own. It shows who's waiting on the raid you're heading to, what everything costs to build, and where to get what you're missing. Hints can be turned down or off.
 
 ### Mario Kart World
 
