@@ -72,4 +72,4 @@ The companion has a live map, songs, a checklist, and a guide that opens up as y
 
 ## Tried it on something else?
 
-If you've played on another device, or tried a game that isn't here, [send a quick report](https://github.com/AlpineBuilds/alpine-releases/issues/new?template=compatibility.yml). Attach the log if you can since it has the exact speeds.
+If you've played on another device, or tried a game that isn't here, [send a quick report](https://github.com/AlpineBuilds/alpine-releases/issues/new?template=compatibility.yml). Attach the log if you can since it has the exact speeds, or send it from the app with **Help › Report a problem** and mention the number.

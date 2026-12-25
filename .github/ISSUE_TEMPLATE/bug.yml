@@ -3,13 +3,13 @@ description: Crashes, freezes, weird graphics or anything else that isn't workin
 body:
   - type: markdown
     attributes:
-      value: Please don't attach any game files, keys or firmware. The log is enough.
+      value: It's quicker to send this from the app, under Help › Report a problem, since the log goes with it. If you've done that already, add the number it gave you below. Please don't attach any game files, keys or firmware.
   - type: input
     id: build
     attributes:
       label: Alpine build
       description: Settings › About shows it.
-      placeholder: 2.0.771
+      placeholder: 2.0.786
     validations:
       required: true
   - type: dropdown
@@ -51,7 +51,7 @@ body:
   - type: textarea
     id: log
     attributes:
-      label: Log
-      description: Drag the file in here. It's the newest one in Android/data/dev.nxnative.android.thormesh/files/logs. It's pretty hard to tell what went wrong without it.
+      label: Report number or log
+      description: Put the number from the app here, or drag the log in. It's the newest one in Android/data/dev.nxnative.android.thormesh/files/logs. It's pretty hard to tell what went wrong without it.
     validations:
       required: false

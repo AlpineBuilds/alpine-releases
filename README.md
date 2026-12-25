@@ -96,13 +96,26 @@ Close other apps before playing, since memory is generally what the bigger games
 
 ## Something not working?
 
-[Open an issue](https://github.com/AlpineBuilds/alpine-releases/issues/new?template=bug.yml) and attach the log, that's usually enough to figure out what happened. After a crash there's a **Share log** button in the app, or grab the newest file from this folder:
+The easiest way is right in the app. Go to **Help › Report a problem**, or use the same button on a game's page, pick what went wrong and tap **Send**. The log goes along with it, and that's usually enough to figure out what happened. When a game closes on its own, the app offers to send one right away.
+
+Reports are private, and names, emails and network addresses are taken out before anything leaves your device. Leave a GitHub or Discord name if you'd like an answer. You also get a number back, so if there's more to say, [open an issue](https://github.com/AlpineBuilds/alpine-releases/issues/new?template=bug.yml) and mention it there.
+
+If something only looks off for a second, open the in-game menu and tap **Mark this moment** first. That makes it a lot easier to find in the log.
+
+<details>
+<summary><strong>Can't send it from the app?</strong></summary>
+
+<br />
+
+Open an issue and attach the log yourself. It's the newest file in this folder:
 
 `Android/data/dev.nxnative.android.thormesh/files/logs/`
 
-If it closed without any message, start the game one more time and send that log instead, since it shows how the last run ended.
+If the game closed without any message, start it one more time and send that log instead, since it shows how the last run ended.
 
-Right now most of the work is going into the short freezes and slower spots in Ocarina, and memory use on the 8 GB and 12 GB Thor.
+</details>
+
+Right now most of the work is going into Splatoon Raiders, the short freezes and slower spots in Ocarina, and memory use on the 8 GB and 12 GB Thor.
 
 ---
 
