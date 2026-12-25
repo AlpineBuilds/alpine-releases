@@ -47,6 +47,8 @@ Nothing else has been tested yet, so if you've tried another game, [send a quick
 | **AYN&nbsp;Thor&nbsp;Base** (8&nbsp;GB) | <img src="assets/status-experimental.svg" alt="Experimental" align="middle" /> | 8 GB is pretty tight, so the bigger games can run out of memory. |
 | **Other Snapdragon 8 Gen 2** | <img src="assets/status-untested.svg" alt="Not tested" align="middle" /> | Same GPU, just haven't had one to try. Reports would definitely help. |
 | **Snapdragon 8 Elite** | <img src="assets/status-issue.svg" alt="Known issue" align="middle" /> | Black screen after picking a save on a Galaxy S25, more in [#9](https://github.com/AlpineBuilds/alpine-releases/issues/9). |
+| **Retroid&nbsp;Pocket&nbsp;5** (Snapdragon&nbsp;865) | <img src="assets/status-looking.svg" alt="Looking into it" align="middle" /> | Runs pretty slow for now, around 11 fps in Ocarina, and the game stopped after about a minute. |
+| **Retroid&nbsp;Pocket&nbsp;Duo** (Adreno&nbsp;722) | <img src="assets/status-looking.svg" alt="Looking into it" align="middle" /> | Ocarina starts, but it's very slow and stopped within the first minute. |
 
 The included GPU driver is only for Adreno, so phones with a different GPU aren't supported.
 
