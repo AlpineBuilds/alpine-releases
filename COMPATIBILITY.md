@@ -2,7 +2,7 @@
 
 What's been played so far, how it runs, and what's still off. Everything here is from my own AYN Thor Max (Snapdragon 8 Gen 2, 16 GB) with the driver that comes with Alpine.
 
-Last updated December 25, 2026, on build 2.0.786.
+Last updated December 26, 2026, on build 2.0.825.
 
 | Game | Status&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Played | Game version | Last measured on |
 | :--- | :--- | :--- | :--- | :--- |
@@ -13,6 +13,7 @@ Last updated December 25, 2026, on build 2.0.786.
 | [Splatoon Raiders](#splatoon-raiders) | <img src="assets/status-good.svg" alt="Good" align="middle" /> | First few raids | v65536 | 2.0.784 |
 | [Mario Kart World](#mario-kart-world) | <img src="assets/status-good.svg" alt="Good" align="middle" /> | Races and free roam | 1.9.0 | 2.0.715 |
 | [Zelda: Ocarina of Time](#the-legend-of-zelda-ocarina-of-time) | <img src="assets/status-good.svg" alt="Good" align="middle" /> | 100% | v131072 | 2.0.771 |
+| [Orbitals](#orbitals) | <img src="assets/status-playable.svg" alt="Playable" align="middle" /> | Opening areas | v327680 | 2.0.824 |
 
 Great is at or close to full speed, Good runs well but has some slower spots, and Playable is more around 20 fps.
 
@@ -46,7 +47,7 @@ The companion has a radar that points to the closest thing you're missing, and i
 
 ### Splatoon Raiders
 
-46 to 53 fps in raids at 720p, and up to 60 in menus and lighter areas. The ship's deck and the biggest scenes are closer to 30 to 40. It's the newest game on here and only the first few raids have been played, so anything past that is still unknown.
+46 to 53 fps in raids at 720p, and up to 60 in menus and lighter areas. The ship's deck and the biggest scenes are closer to 30 to 40. Only the first few raids have been played, so anything past that is still unknown.
 
 It can freeze for about a third of a second every minute or so, and new places can stutter the first time. At the very start, some words you're supposed to pick can be missing. 720p is the resolution to start with. It hasn't been tried on the 8 GB or 12 GB Thor yet.
 
@@ -67,6 +68,14 @@ It still has short freezes, usually about a third of a second but sometimes long
 The 720p Fast preset is a good place to start. Fastest gains the most speed, but there's less grass.
 
 The companion has a live map, songs, a checklist, and a guide that opens up as you play so it doesn't spoil the story.
+
+### Orbitals
+
+20 to 30 fps in the opening areas. The settlement is the heaviest spot so far, usually 20 to 24 there. It's the newest game on here and only the opening areas have been played, so anything past that is still unknown.
+
+It's a game for two, but one controller can play both characters if you pick Just me on the second screen. Prepare takes a while since it's a big game, and the first few minutes can stutter. It hasn't been tried on the 8 GB or 12 GB Thor yet.
+
+The companion shows what each of you has to do, your tools and air, and where the other one is. It can also be the second controller if someone's playing with you.
 
 ---
 
