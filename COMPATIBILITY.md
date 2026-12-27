@@ -13,7 +13,7 @@ Last updated December 26, 2026, on build 2.0.825.
 | [Splatoon Raiders](#splatoon-raiders) | <img src="assets/status-good.svg" alt="Good" align="middle" /> | First few raids | v65536 | 2.0.784 |
 | [Mario Kart World](#mario-kart-world) | <img src="assets/status-good.svg" alt="Good" align="middle" /> | Races and free roam | 1.9.0 | 2.0.715 |
 | [Zelda: Ocarina of Time](#the-legend-of-zelda-ocarina-of-time) | <img src="assets/status-good.svg" alt="Good" align="middle" /> | 100% | v131072 | 2.0.771 |
-| [Orbitals](#orbitals) | <img src="assets/status-playable.svg" alt="Playable" align="middle" /> | Opening areas | v327680 | 2.0.824 |
+| [Orbitals](#orbitals) | <img src="assets/status-good.svg" alt="Good" align="middle" /> | Opening through leaving the settlement | v327680 | 2.0.824 |
 
 Great is at or close to full speed, Good runs well but has some slower spots, and Playable is more around 20 fps.
 
@@ -71,7 +71,7 @@ The companion has a live map, songs, a checklist, and a guide that opens up as y
 
 ### Orbitals
 
-20 to 30 fps in the opening areas. The settlement is the heaviest spot so far, usually 20 to 24 there. It's the newest game on here and only the opening areas have been played, so anything past that is still unknown.
+25 to 30 fps most of the time, and the game itself is capped at 30. The settlement at the start is the heaviest spot so far, and it can dip to around 20 there. It also pauses for about half a second a few times while that area loads in, and it's pretty smooth after that. It's the newest game on here and it's only been played up to leaving the settlement, so anything past that is still unknown.
 
 It's a game for two, but one controller can play both characters if you pick Just me on the second screen. Prepare takes a while since it's a big game, and the first few minutes can stutter. It hasn't been tried on the 8 GB or 12 GB Thor yet.
 

@@ -31,7 +31,7 @@ Speeds are from my own Thor Max. There's more on each game in [COMPATIBILITY.md]
 | **Splatoon Raiders** | <img src="assets/status-good.svg" alt="Good" align="middle" /> | 46 to 53 fps in raids, 30 to 40 in the biggest scenes | First few raids |
 | **Mario Kart World** | <img src="assets/status-good.svg" alt="Good" align="middle" /> | 34 to 51 fps in races | Races and free roam |
 | **Zelda: Ocarina of Time** | <img src="assets/status-good.svg" alt="Good" align="middle" /> | 25 to 40 fps in most places, closer to 20 in the busiest spots | 100% |
-| **Orbitals** | <img src="assets/status-playable.svg" alt="Playable" align="middle" /> | 20 to 30 fps, closer to 20 in the busiest views | Opening areas |
+| **Orbitals** | <img src="assets/status-good.svg" alt="Good" align="middle" /> | 25 to 30 fps, closer to 20 in the busiest part of the opening | Opening through leaving the settlement |
 
 Great is at or close to full speed, Good runs well but has some slower spots, and Playable is more around 20 fps.
 
