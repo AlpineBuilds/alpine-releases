@@ -25,6 +25,7 @@ Alpine wouldn't exist without other people's open source work, so thank you to e
 | [kartnative](https://github.com/pahorema/kartnative), [nx2android](https://github.com/shirai91/nx2android), [mkw-recomp](https://github.com/adriadam10/mkw-recomp), [Savetone](https://github.com/trulyomega/savetone), [NX2navi-Trainer](https://github.com/Miragui/NX2navi-Trainer) | MIT | Findings and data for single games |
 | [Recompia](https://github.com/Dittobyte/Recompia), [PokoHex](https://github.com/berichan/PokoHex), [Hookshot](https://github.com/NotRexed/Hookshot) | GPL-3.0 | Findings and data for single games |
 | [Fortune's Weave save editing](https://github.com/stephenjayakar/fortune_weave_save_editing) | CC BY 4.0 | Save data notes |
+| [Overpass](https://github.com/RedHatOfficial/Overpass) | OFL-1.1 | The lettering in this page's pictures |
 
 The full notices with all of the licence texts are in the app, and in the source for each release (`android/NOTICE.md`).
 

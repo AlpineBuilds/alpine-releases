@@ -1,73 +1,75 @@
-<div align="center">
-
-<img src="assets/alpine-banner.svg" alt="Alpine: your own games, running natively on the AYN Thor" width="100%" />
-
 <p>
-  <a href="https://github.com/AlpineBuilds/alpine-releases/releases"><img src="https://img.shields.io/github/v/release/AlpineBuilds/alpine-releases?include_prereleases&style=for-the-badge&label=Latest%20build&color=3FC7A8&labelColor=0E2540" alt="Latest build" /></a>
-  <a href="https://github.com/AlpineBuilds/alpine-releases/releases"><img src="https://img.shields.io/github/downloads/AlpineBuilds/alpine-releases/total?style=for-the-badge&label=Downloads&color=6F94B6&labelColor=0E2540" alt="Total downloads" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-9BC3D9?style=for-the-badge&labelColor=0E2540" alt="License: GPL-3.0-or-later" /></a>
-  <a href="https://ko-fi.com/alpineonandroid"><img src="https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white&labelColor=0E2540" alt="Support Alpine on Ko-fi" /></a>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/map/header-small-dark.svg" />
+  <source media="(max-width: 600px)" srcset="assets/map/header-small-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/map/header-dark.svg" />
+  <img src="assets/map/header-light.svg" alt="Alpine: your own games, running natively on Android" width="100%" />
+</picture>
 </p>
 
-**Alpine runs games dumped from your own console natively on Android.**<br />
-Built and tuned around the AYN Thor.
+<p>
+<a href="https://github.com/AlpineBuilds/alpine-releases/releases"><img src="assets/map/sign-download.svg" alt="Download" height="42" /></a>
+<a href="#getting-started"><img src="assets/map/sign-start.svg" alt="Getting started" height="42" /></a>
+<a href="#something-not-working"><img src="assets/map/sign-report.svg" alt="Report a problem" height="42" /></a>
+<a href="https://ko-fi.com/alpineonandroid"><img src="assets/map/sign-kofi.svg" alt="Ko-fi" height="42" /></a>
+</p>
 
-**[Download](https://github.com/AlpineBuilds/alpine-releases/releases)** &nbsp;·&nbsp; **[Games](#games)** &nbsp;·&nbsp; **[Devices](#devices)** &nbsp;·&nbsp; **[Getting started](#getting-started)** &nbsp;·&nbsp; **[Report a problem](#something-not-working)**
+Alpine runs games dumped from your own console natively on Android. It's built and tuned around the AYN Thor.
 
-</div>
+<p>
+<a href="https://github.com/AlpineBuilds/alpine-releases/blob/main/COMPATIBILITY.md">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/map/climb-small-dark.svg" />
+  <source media="(max-width: 600px)" srcset="assets/map/climb-small-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/map/climb-dark.svg" />
+  <img src="assets/map/climb-light.svg" alt="How each game runs, best first: Pokémon Pokopia 60 fps, Fire Emblem: Fortune’s Weave 30 fps, Star Fox 55 to 60 fps, Orbitals 25 to 30 fps, Donkey Kong Bananza 30 to 58 fps, Splatoon Raiders 30 to 53 fps, Mario Kart World 34 to 51 fps, Zelda: Ocarina of Time 25 to 40 fps" width="100%" />
+</picture>
+</a>
+</p>
 
----
+Speeds are from my own Thor Max. There's more on each game in [COMPATIBILITY.md](https://github.com/AlpineBuilds/alpine-releases/blob/main/COMPATIBILITY.md), like what's still off and which build it was tested on. Nothing else has been tested yet, so if you've tried another game, [send a quick report](https://github.com/AlpineBuilds/alpine-releases/issues/new?template=compatibility.yml).
 
-## Games
+<details>
+<summary>The same thing as a table</summary>
 
-Speeds are from my own Thor Max. There's more on each game in [COMPATIBILITY.md](https://github.com/AlpineBuilds/alpine-releases/blob/main/COMPATIBILITY.md), like what's still off and which build it was tested on.
+<br />
 
-| Game | Status&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Speed on the Thor Max | Played |
+| Game | Status | Speed on the Thor Max | Played |
 | :--- | :--- | :--- | :--- |
-| **Pokémon Pokopia** | <img src="assets/status-great.svg" alt="Great" align="middle" /> | 60 fps | First areas |
-| **Fire Emblem: Fortune's Weave** | <img src="assets/status-great.svg" alt="Great" align="middle" /> | 30 fps, the game's own speed | Early chapters |
-| **Star Fox** | <img src="assets/status-great.svg" alt="Great" align="middle" /> | 55 to 60 fps, lower in cutscenes | Full game |
-| **Donkey Kong Bananza** | <img src="assets/status-good.svg" alt="Good" align="middle" /> | 45 to 58 fps, 30 to 40 when a lot is going on | Several layers |
-| **Splatoon Raiders** | <img src="assets/status-good.svg" alt="Good" align="middle" /> | 46 to 53 fps in raids, 30 to 40 in the biggest scenes | First few raids |
-| **Mario Kart World** | <img src="assets/status-good.svg" alt="Good" align="middle" /> | 34 to 51 fps in races | Races and free roam |
-| **Zelda: Ocarina of Time** | <img src="assets/status-good.svg" alt="Good" align="middle" /> | 25 to 40 fps in most places, closer to 20 in the busiest spots | 100% |
-| **Orbitals** | <img src="assets/status-good.svg" alt="Good" align="middle" /> | 25 to 30 fps, closer to 20 in the busiest part of the opening | Opening through leaving the settlement |
+| **Pokémon Pokopia** | Great | 60 fps | First areas |
+| **Fire Emblem: Fortune's Weave** | Great | 30 fps, the game's own speed | Early chapters |
+| **Star Fox** | Great | 55 to 60 fps, lower in cutscenes | Full game |
+| **Donkey Kong Bananza** | Good | 45 to 58 fps, 30 to 40 when a lot is going on | Several layers |
+| **Splatoon Raiders** | Good | 46 to 53 fps in raids, 30 to 40 in the biggest scenes | First few raids |
+| **Mario Kart World** | Good | 34 to 51 fps in races | Races and free roam |
+| **Zelda: Ocarina of Time** | Good | 25 to 40 fps in most places, closer to 20 in the busiest spots | 100% |
+| **Orbitals** | Good | 25 to 30 fps, closer to 20 in the busiest part of the opening | Opening through leaving the settlement |
 
 Great is at or close to full speed, Good runs well but has some slower spots, and Playable is more around 20 fps.
 
-Nothing else has been tested yet, so if you've tried another game, [send a quick report](https://github.com/AlpineBuilds/alpine-releases/issues/new?template=compatibility.yml).
-
----
+</details>
 
 ## Devices
 
-| Device | Status&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Notes |
-| :--- | :--- | :--- |
-| **AYN&nbsp;Thor&nbsp;Max** (16&nbsp;GB) | <img src="assets/status-main.svg" alt="Main device" align="middle" /> | What Alpine is built and tested on, so it gets the most attention. |
-| **AYN&nbsp;Thor&nbsp;Pro** (12&nbsp;GB) | <img src="assets/status-works.svg" alt="Works" align="middle" /> | Less tested, and uses lighter memory settings. Worth closing other apps first, especially for Ocarina. |
-| **AYN&nbsp;Thor&nbsp;Base** (8&nbsp;GB) | <img src="assets/status-experimental.svg" alt="Experimental" align="middle" /> | 8 GB is pretty tight, so the bigger games can run out of memory. |
-| **Other Snapdragon 8 Gen 2** | <img src="assets/status-untested.svg" alt="Not tested" align="middle" /> | Same GPU, just haven't had one to try. Reports would definitely help. |
-| **Snapdragon 8 Elite** | <img src="assets/status-issue.svg" alt="Known issue" align="middle" /> | Hit or miss for now. Ocarina has been closing after a few minutes on the Odin 3, but someone got 38 minutes out of it on a tablet with the same chip, using the Turnip v27.0.0-R4-patched driver. It's worth trying if yours keeps closing, and I'd like to hear how it goes. The Galaxy S25 can still show a black screen after picking a save, more in [#9](https://github.com/AlpineBuilds/alpine-releases/issues/9). |
-| **Retroid&nbsp;Pocket&nbsp;5** (Snapdragon&nbsp;865) | <img src="assets/status-looking.svg" alt="Looking into it" align="middle" /> | Runs pretty slow for now, around 11 fps in Ocarina, and the game stopped after about a minute. |
-| **Retroid&nbsp;Pocket&nbsp;Duo** (Adreno&nbsp;722) | <img src="assets/status-looking.svg" alt="Looking into it" align="middle" /> | Ocarina starts, but it's very slow and stopped within the first minute. |
+- **AYN Thor Max** (16 GB), main device. What Alpine is built and tested on, so it gets the most attention.
+- **AYN Thor Pro** (12 GB), works. Less tested, and uses lighter memory settings. Worth closing other apps first, especially for Ocarina.
+- **AYN Thor Base** (8 GB), experimental. 8 GB is pretty tight, so the bigger games can run out of memory.
+- **Other Snapdragon 8 Gen 2**, not tested. Same GPU, just haven't had one to try. Reports would definitely help.
+- **Snapdragon 8 Elite**, known issue. Hit or miss for now. Ocarina has been closing after a few minutes on the Odin 3, but someone got 38 minutes out of it on a tablet with the same chip, using the Turnip v27.0.0-R4-patched driver. It's worth trying if yours keeps closing, and I'd like to hear how it goes. The Galaxy S25 can still show a black screen after picking a save, more in [#9](https://github.com/AlpineBuilds/alpine-releases/issues/9).
+- **Retroid Pocket 5** (Snapdragon 865), looking into it. Runs pretty slow for now, around 11 fps in Ocarina, and the game stopped after about a minute.
+- **Retroid Pocket Duo** (Adreno 722), looking into it. Ocarina starts, but it's very slow and stopped within the first minute.
 
 The Thor comes first since that's what I have, but the plan is for Alpine to run well on more Android devices over time. If yours isn't working yet, sending a report from the app is the best way to help with that.
 
 The included GPU driver is only for Adreno, so phones with a different GPU aren't supported.
 
----
-
 ## The second screen
 
-<img src="assets/companions.png" alt="Three companion screens: a mission map, a checklist and a journal" width="100%" />
-
-<br />
+<p><img src="assets/map/companions.png" alt="Three companion screens: a mission map, a checklist and a journal" width="100%" /></p>
 
 The Thor has two screens, so the bottom one should actually be useful. Every game on the list has its own companion, and depending on the game that's a live map, a radar, a checklist or race info. Ocarina also lets you pick how much it gives away, so a first playthrough won't get spoiled.
 
 Alpine also comes with its own GPU driver (Turnip, built for the Thor's Adreno 740), and each game starts on settings that are already worked out, so there isn't much to mess with. Updates are done in the app and go right over the old build, so saves stay where they are.
-
----
 
 ## Getting started
 
@@ -97,8 +99,6 @@ Close other apps before playing, since memory is generally what the bigger games
 
 </details>
 
----
-
 ## Something not working?
 
 The easiest way is right in the app. Go to **Help › Report a problem**, or use the same button on a game's page, pick what went wrong and tap **Send**. The log goes along with it, and that's usually enough to figure out what happened. When a game closes on its own, the app offers to send one right away.
@@ -120,9 +120,7 @@ If the game closed without any message, start it one more time and send that log
 
 </details>
 
-Right now most of the work is going into Splatoon Raiders, the short freezes and slower spots in Ocarina, and memory use on the 8 GB and 12 GB Thor.
-
----
+Right now most of the work is going into Orbitals, the short freezes and slower spots in Ocarina, and memory use on the 8 GB and 12 GB Thor.
 
 ## About
 
@@ -132,9 +130,4 @@ It's free software under the [GPL, version 3 or later](https://github.com/Alpine
 
 A lot of this is built on other people's work, and they're listed in [CREDITS.md](https://github.com/AlpineBuilds/alpine-releases/blob/main/CREDITS.md). When sharing Alpine, please link to this page instead of passing the APK around so everyone gets the newest build.
 
-<div align="center">
-<br />
-
 Alpine is free and it's staying that way. There's a [Ko-fi](https://ko-fi.com/alpineonandroid) if you'd like to support it. It doesn't unlock anything, it just helps me keep working on it.
-
-</div>
