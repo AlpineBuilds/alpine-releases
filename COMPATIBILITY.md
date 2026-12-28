@@ -2,13 +2,14 @@
 
 What's been played so far, how it runs, and what's still off. Everything here is from my own AYN Thor Max (Snapdragon 8 Gen 2, 16 GB) with the driver that comes with Alpine.
 
-Last updated December 26, 2026, on build 2.0.825.
+Last updated December 27, 2026, on build 2.0.864.
 
 | Game | Status | Played | Game version | Last measured on |
 | :--- | :--- | :--- | :--- | :--- |
 | [Pokémon Pokopia](#pokémon-pokopia) | Great | First areas | 3.0.0 | 2.0.750 |
 | [Fire Emblem: Fortune's Weave](#fire-emblem-fortunes-weave) | Great | Early chapters | v131072 | 2.0.769 |
 | [Star Fox](#star-fox) | Great | Full game | v131072 | 2.0.707 |
+| [Yoshi and the Mysterious Book](#yoshi-and-the-mysterious-book) | Good | First chapter | 1.0.2 | 2.0.864 |
 | [Donkey Kong Bananza](#donkey-kong-bananza) | Good | Several layers | v458752 | 2.0.750 |
 | [Splatoon Raiders](#splatoon-raiders) | Good | First few raids | v65536 | 2.0.784 |
 | [Mario Kart World](#mario-kart-world) | Good | Races and free roam | 1.9.0 | 2.0.715 |
@@ -38,6 +39,14 @@ The companion has plans for the day, people, quests and a search. Recruiting, gi
 55 to 60 fps in most missions, 45 to 56 in the last fights and 23 to 30 in cutscenes. Played all the way through.
 
 The companion has a mission briefing, the route map, records and challenges.
+
+### Yoshi and the Mysterious Book
+
+50 to 60 fps in the first areas, and closer to 26 to 41 on the chapter pages since those draw a lot more. It's the newest game on here and only the first chapter has been played, so anything past that is still unknown.
+
+You'll need update 1.0.2. Prepare makes the shaders for the opening and the first chapter, and places after that make theirs while you play. Things can be missing for a moment the first time you get somewhere new. It hasn't been tried on the 8 GB or 12 GB Thor yet.
+
+The companion is the book itself. Each habitat has pages to swipe through, and when you discover something it turns to that page and draws it in. Hints can be turned off, or set to show everything.
 
 ### Donkey Kong Bananza
 
@@ -71,7 +80,7 @@ The companion has a live map, songs, a checklist, and a guide that opens up as y
 
 ### Orbitals
 
-25 to 30 fps most of the time, and the game itself is capped at 30. The settlement at the start is the heaviest spot so far, and it can dip to around 20 there. It also pauses for about half a second a few times while that area loads in, and it's pretty smooth after that. It's the newest game on here and it's only been played up to leaving the settlement, so anything past that is still unknown.
+25 to 30 fps most of the time, and the game itself is capped at 30. The settlement at the start is the heaviest spot so far, and it can dip to around 20 there. It also pauses for about half a second a few times while that area loads in, and it's pretty smooth after that. It's only been played up to leaving the settlement, so anything past that is still unknown.
 
 It's a game for two, but one controller can play both characters if you pick Just me on the second screen. Prepare takes a while since it's a big game, and the first few minutes can stutter. It hasn't been tried on the 8 GB or 12 GB Thor yet.
 

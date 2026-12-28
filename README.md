@@ -22,7 +22,7 @@ Alpine runs games dumped from your own console natively on Android. It's built a
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/map/climb-small-dark.svg" />
   <source media="(max-width: 600px)" srcset="assets/map/climb-small-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/map/climb-dark.svg" />
-  <img src="assets/map/climb-light.svg" alt="How each game runs, best first: Pokémon Pokopia 60 fps, Fire Emblem: Fortune’s Weave 30 fps, Star Fox 55 to 60 fps, Orbitals 25 to 30 fps, Donkey Kong Bananza 30 to 58 fps, Splatoon Raiders 30 to 53 fps, Mario Kart World 34 to 51 fps, Zelda: Ocarina of Time 25 to 40 fps" width="100%" />
+  <img src="assets/map/climb-light.svg" alt="How each game runs, best first: Pokémon Pokopia 60 fps, Fire Emblem: Fortune’s Weave 30 fps, Star Fox 55 to 60 fps, Yoshi and the Mysterious Book 26 to 60 fps, Orbitals 25 to 30 fps, Donkey Kong Bananza 30 to 58 fps, Splatoon Raiders 30 to 53 fps, Mario Kart World 34 to 51 fps, Zelda: Ocarina of Time 25 to 40 fps" width="100%" />
 </picture>
 </a>
 </p>
@@ -39,6 +39,7 @@ Speeds are from my own Thor Max. There's more on each game in [COMPATIBILITY.md]
 | **Pokémon Pokopia** | Great | 60 fps | First areas |
 | **Fire Emblem: Fortune's Weave** | Great | 30 fps, the game's own speed | Early chapters |
 | **Star Fox** | Great | 55 to 60 fps, lower in cutscenes | Full game |
+| **Yoshi and the Mysterious Book** | Good | 50 to 60 fps in the first areas, 26 to 41 on the chapter pages | First chapter |
 | **Donkey Kong Bananza** | Good | 45 to 58 fps, 30 to 40 when a lot is going on | Several layers |
 | **Splatoon Raiders** | Good | 46 to 53 fps in raids, 30 to 40 in the biggest scenes | First few raids |
 | **Mario Kart World** | Good | 34 to 51 fps in races | Races and free roam |
@@ -120,7 +121,7 @@ If the game closed without any message, start it one more time and send that log
 
 </details>
 
-Right now most of the work is going into Orbitals, the short freezes and slower spots in Ocarina, and memory use on the 8 GB and 12 GB Thor.
+Right now most of the work is going into Yoshi and Orbitals, the short freezes and slower spots in Ocarina, and memory use on the 8 GB and 12 GB Thor.
 
 ## About
 
