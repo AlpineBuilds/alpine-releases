@@ -2,7 +2,7 @@
 
 What's been played so far, how it runs, and what's still off. Everything here is from my own AYN Thor Max (Snapdragon 8 Gen 2, 16 GB) with the driver that comes with Alpine.
 
-Last updated December 27, 2026, on build 2.0.864.
+Last updated December 29, 2026, on build 2.0.924.
 
 | Game | Status | Played | Game version | Last measured on |
 | :--- | :--- | :--- | :--- | :--- |
@@ -13,6 +13,7 @@ Last updated December 27, 2026, on build 2.0.864.
 | [Donkey Kong Bananza](#donkey-kong-bananza) | Good | Several layers | v458752 | 2.0.750 |
 | [Splatoon Raiders](#splatoon-raiders) | Good | First few raids | v65536 | 2.0.784 |
 | [Mario Kart World](#mario-kart-world) | Good | Races and free roam | 1.9.0 | 2.0.715 |
+| [ELDEN RING Tarnished Edition](#elden-ring-tarnished-edition) | Good | Limgrave | 1.0.1 | 2.0.924 |
 | [Zelda: Ocarina of Time](#the-legend-of-zelda-ocarina-of-time) | Good | 100% | v131072 | 2.0.771 |
 | [Orbitals](#orbitals) | Good | Opening through leaving the settlement | v327680 | 2.0.824 |
 
@@ -42,7 +43,7 @@ The companion has a mission briefing, the route map, records and challenges.
 
 ### Yoshi and the Mysterious Book
 
-50 to 60 fps in the first areas, and closer to 26 to 41 on the chapter pages since those draw a lot more. It's the newest game on here and only the first chapter has been played, so anything past that is still unknown.
+50 to 60 fps in the first areas, and closer to 26 to 41 on the chapter pages since those draw a lot more. Only the first chapter has been played, so anything past that is still unknown.
 
 You'll need update 1.0.2. Prepare makes the shaders for the opening and the first chapter, and places after that make theirs while you play. Things can be missing for a moment the first time you get somewhere new. It hasn't been tried on the 8 GB or 12 GB Thor yet.
 
@@ -67,6 +68,14 @@ The companion follows your progress on its own. It shows who's waiting on the ra
 34 to 51 fps in races and 57 to 60 in menus. Races and free roam have been played so far.
 
 The companion shows the course map with all the racers, your place, items and lap times.
+
+### ELDEN RING Tarnished Edition
+
+33 to 45 fps in most places at 720p, and closer to 25 in the heaviest views. It's the newest game on here and only Limgrave has been played, so anything past that is still unknown.
+
+Prepare takes a while the first time since it's a big game. Distant fog can look a bit green on the Thor. It's toned down now, and there's an option to turn that fog off. If you need more speed, try Performance graphics in the game's options.
+
+The companion is the game's own map with your position on it, and it can lead you to items, graces and bosses. It also keeps track of quests, what you've found and what your next upgrade needs. Bosses you haven't met stay unnamed until you tap them, or you can set it to show everything.
 
 ### The Legend of Zelda: Ocarina of Time
 
