@@ -22,30 +22,32 @@ Alpine runs games dumped from your own console natively on Android. It's built a
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/map/climb-small-dark.svg" />
   <source media="(max-width: 600px)" srcset="assets/map/climb-small-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/map/climb-dark.svg" />
-  <img src="assets/map/climb-light.svg" alt="How each game runs, best first: Pokémon Pokopia 60 fps, Fire Emblem: Fortune’s Weave 30 fps, Star Fox 55 to 60 fps, Yoshi and the Mysterious Book 26 to 60 fps, Orbitals 25 to 30 fps, Donkey Kong Bananza 30 to 58 fps, Splatoon Raiders 30 to 53 fps, Mario Kart World 34 to 51 fps, ELDEN RING 25 to 45 fps, Zelda: Ocarina of Time 25 to 40 fps" width="100%" />
+  <img src="assets/map/climb-light.svg" alt="How each game runs, best first: Pokémon Pokopia 60 fps, Fire Emblem: Fortune’s Weave 30 fps, Star Fox 55 to 60 fps, Yoshi and the Mysterious Book 30 to 60 fps, Splatoon Raiders 35 to 60 fps, Orbitals 20 to 30 fps, Donkey Kong Bananza 30 to 58 fps, Zelda: Ocarina of Time 25 to 50 fps, Mario Kart World 35 to 46 fps, ELDEN RING 30 to 42 fps" width="100%" />
 </picture>
 </a>
 </p>
 
-Speeds are from my own Thor Max. There's more on each game in [COMPATIBILITY.md](https://github.com/AlpineBuilds/alpine-releases/blob/main/COMPATIBILITY.md), like what's still off and which build it was tested on. Nothing else has been tested yet, so if you've tried another game, [send a quick report](https://github.com/AlpineBuilds/alpine-releases/issues/new?template=compatibility.yml).
+A lot of the recent work went into speed, and it shows the most in Ocarina, Splatoon Raiders and Yoshi. The numbers are from my own Thor Max, along with some longer Ocarina sessions people have sent in from theirs. That's all without frame generation.
+
+There's more on each game in [COMPATIBILITY.md](https://github.com/AlpineBuilds/alpine-releases/blob/main/COMPATIBILITY.md), like what's still off and which build it was tested on. If you've tried a game that isn't here, [send a quick report](https://github.com/AlpineBuilds/alpine-releases/issues/new?template=compatibility.yml).
 
 <details>
 <summary>The same thing as a table</summary>
 
 <br />
 
-| Game | Status | Speed on the Thor Max | Played |
+| Game | Status | Speed on the Thor | Played |
 | :--- | :--- | :--- | :--- |
-| **Pokémon Pokopia** | Great | 60 fps | First areas |
-| **Fire Emblem: Fortune's Weave** | Great | 30 fps, the game's own speed | Early chapters |
-| **Star Fox** | Great | 55 to 60 fps, lower in cutscenes | Full game |
-| **Yoshi and the Mysterious Book** | Good | 50 to 60 fps in the first areas, 26 to 41 on the chapter pages | First chapter |
+| **Pokémon Pokopia** | Great | 58 to 60 fps at 1080p | First areas |
+| **Fire Emblem: Fortune's Weave** | Great | 30 fps, the game's own speed, or 35 to 55 with the cap set to 60 | Early chapters |
+| **Star Fox** | Great | 60 fps in most missions, 47 to 56 in the busiest ones, lower in cutscenes | Full game |
+| **Yoshi and the Mysterious Book** | Good | 60 fps in the first areas, 30 to 55 on the chapter pages | First chapter |
+| **Splatoon Raiders** | Good | 48 to 60 fps in raids, 35 to 45 in the biggest scenes | First few raids |
+| **Orbitals** | Good | 26 to 30 fps, closer to 20 in the first settlement | Opening through leaving the settlement |
 | **Donkey Kong Bananza** | Good | 45 to 58 fps, 30 to 40 when a lot is going on | Several layers |
-| **Splatoon Raiders** | Good | 46 to 53 fps in raids, 30 to 40 in the biggest scenes | First few raids |
-| **Mario Kart World** | Good | 34 to 51 fps in races | Races and free roam |
-| **ELDEN RING Tarnished Edition** | Good | 33 to 45 fps in most places, closer to 25 in the heaviest views | Limgrave |
-| **Zelda: Ocarina of Time** | Good | 25 to 40 fps in most places, closer to 20 in the busiest spots | 100% |
-| **Orbitals** | Good | 25 to 30 fps, closer to 20 in the busiest part of the opening | Opening through leaving the settlement |
+| **Zelda: Ocarina of Time** | Good | 30 to 50 fps in most places, closer to 25 in the busiest spots | 100% |
+| **Mario Kart World** | Good | 35 to 46 fps in races | Races and free roam |
+| **ELDEN RING Tarnished Edition** | Good | 32 to 42 fps in most places, closer to 30 in the heaviest views | Limgrave |
 
 Great is at or close to full speed, Good runs well but has some slower spots, and Playable is more around 20 fps.
 
@@ -53,17 +55,24 @@ Great is at or close to full speed, Good runs well but has some slower spots, an
 
 ## Devices
 
-- **AYN Thor Max** (16 GB), main device. What Alpine is built and tested on, so it gets the most attention.
-- **AYN Thor Pro** (12 GB), works. Less tested, and uses lighter memory settings. Worth closing other apps first, especially for Ocarina.
-- **AYN Thor Base** (8 GB), experimental. 8 GB is pretty tight, so the bigger games can run out of memory.
-- **Other Snapdragon 8 Gen 2**, not tested. Same GPU, just haven't had one to try. Reports would definitely help.
-- **Snapdragon 8 Elite**, known issue. Hit or miss for now. Ocarina has been closing after a few minutes on the Odin 3, but someone got 38 minutes out of it on a tablet with the same chip, using the Turnip v27.0.0-R4-patched driver. It's worth trying if yours keeps closing, and I'd like to hear how it goes. The Galaxy S25 can still show a black screen after picking a save, more in [#9](https://github.com/AlpineBuilds/alpine-releases/issues/9).
-- **Retroid Pocket 5** (Snapdragon 865), looking into it. Runs pretty slow for now, around 11 fps in Ocarina, and the game stopped after about a minute.
-- **Retroid Pocket Duo** (Adreno 722), looking into it. Ocarina starts, but it's very slow and stopped within the first minute.
+Alpine is built and tested on the Thor, but reports have come in from quite a few other devices now, so this is a better idea of where it stands.
+
+| Device | How it's going | What's been seen so far |
+| :--- | :--- | :--- |
+| **AYN Thor Max**, 16 GB | Main device | Gets the most attention, and it's where most of the speeds above come from |
+| **AYN Thor Pro**, 12 GB | Works well | Ocarina around 36 to 42 fps in sessions of up to 30 minutes. Worth closing other apps first |
+| **AYN Thor Base**, 8 GB | Works, tight on memory | Ocarina around 35 to 45 fps in the better runs, but the bigger games can slow down or run out of memory |
+| **Other Snapdragon 8 Gen 2** | Works | Same GPU as the Thor. Pokopia around 55 fps and Ocarina mostly 30 to 40 on the Retroid Pocket 6. The Odin 2, Odin 2 Portal and Xiaomi Pad 6S Pro run too |
+| **Snapdragon 8 Gen 3** | Runs, but slower | Ocarina around 28 fps and Mario Kart World around 20, both in longer sessions |
+| **Snapdragon 8 Elite** | Hit or miss | Can be really fast, but it depends on the driver. More below |
+| **Retroid Pocket 5** | Looking into it | Around 29 fps in Mario Kart World and 11 in Ocarina, and both stopped within a couple of minutes |
+| **Retroid Pocket Duo** | Looking into it | Ocarina starts, but it's very slow and stops within the first minute |
+
+On the Snapdragon 8 Elite, the driver that comes with Alpine isn't the one to use yet. The Odin 3 held 60 fps in Mario Kart World for almost 10 minutes with Turnip v27.0.0-R4-patched, so that's the one I'd try first. Ocarina gets around 45 to 60 fps on the Odin 3 and about 40 on the Galaxy S25 Ultra, but it can still stop after a few minutes. The longest run so far was 38 minutes, on a tablet with the same chip.
 
 The Thor comes first since that's what I have, but the plan is for Alpine to run well on more Android devices over time. If yours isn't working yet, sending a report from the app is the best way to help with that.
 
-The included GPU driver is only for Adreno, so phones with a different GPU aren't supported.
+The included GPU driver is made for Adreno. Phones with a different GPU can start some games, but they're too slow to play for now.
 
 ## The second screen
 
@@ -122,7 +131,7 @@ If the game closed without any message, start it one more time and send that log
 
 </details>
 
-Right now most of the work is going into ELDEN RING and its companion, the short freezes and slower spots in Ocarina, and memory use on the 8 GB and 12 GB Thor.
+Right now most of the work is going into the slower spots in Ocarina, ELDEN RING and Mario Kart World, the short freezes in Ocarina, and memory use on the 8 GB and 12 GB Thor.
 
 ## About
 
